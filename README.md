@@ -38,6 +38,23 @@ deleted files/users, and (per `bowlroll-grab`'s README) files gated behind a
 login this project doesn't have, are both expected, normal outcomes that the
 grab pipeline discovers and records, not failures of this seeder.
 
+## Scale
+
+A live 40-id uniform-random density sample for each kind, existence
+checked via the real 404 redirect:
+
+| kind | range sampled | density | estimate |
+|---|---:|---:|---:|
+| file | [1, 364,210] | 88.7% ever existed (46.3% deleted by uploader since, 42.5% still live; see `bowlroll-grab`'s README for the full breakdown) | ≈ 323,000 ever-existed |
+| user | [1, 1,113,492] | 100% | ≈ 1,113,000 |
+
+user's 100% is real, not a measurement artifact of the kind found and
+documented in this warrior's Gaia Online sibling project (confirmed here
+by checking a genuinely out-of-range id, e.g. 999999999, which does
+correctly redirect to `/errors/404.html`) -- bowlroll user profile pages
+for ids within the detected signup frontier simply don't appear to 404 at
+all, unlike files (which are routinely deleted by their uploaders).
+
 ## Tests
 
 ```
