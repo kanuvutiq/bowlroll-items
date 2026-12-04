@@ -1,7 +1,7 @@
 # bowlroll-items
 
 The seeder half of a two-stage ArchiveTeam-style project for
-[bowlroll.net](https://bowlroll.net/). [`bowlroll-grab`](https://github.com/kanuvutiq/bowlroll-grab)'s
+[bowlroll.net](https://bowlroll.net/). [`bowlroll-grab`](https://github.com/snavorious/bowlroll-grab)'s
 `pipeline.py` is stage two: it consumes `file:<id>`/`user:<id>` items a
 tracker hands it. This is stage one, which the project would otherwise be
 missing -- a warrior draining whatever the tracker holds would stop as soon
